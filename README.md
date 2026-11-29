@@ -80,6 +80,7 @@ Hosted platforms for building, running, and managing agents — low-code to full
 - [LiveKit Agents](https://github.com/livekit/agents) `OSS` — Real-time voice agent framework on WebRTC; open source with plugin architecture and MCP support.
 - [Zapier Agents](https://zapier.com/agents) — Custom AI teammates inside Zapier automations, grounded in company knowledge.
 - [Flowise](https://github.com/FlowiseAI/Flowise) `OSS` `(sunsetting)` — Visual LangChain/LlamaIndex agent builder; sunsetting — do not build on it.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents, self-hosted on your own Kubernetes with Helm; every conversation, tool call, log and cost is recorded.
 
 ## Autonomous Coding Agents
 
