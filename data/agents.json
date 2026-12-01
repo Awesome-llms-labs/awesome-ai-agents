@@ -786,6 +786,18 @@
     "description": "Widely-used open-source browser-agent library (Playwright); CLI 2.0 uses the Chrome DevTools Protocol."
   },
   {
+    "id": "blackice",
+    "name": "BLACKICE",
+    "url": "https://github.com/MoonlightClarity/BLACKICE",
+    "github": "MoonlightClarity/BLACKICE",
+    "license": "Apache-2.0",
+    "status": "beta",
+    "categories": [
+      "computer-use"
+    ],
+    "description": "Open-source Windows desktop agent harness with tool execution and persistent Goals; currently in staging."
+  },
+  {
     "id": "skyvern",
     "name": "Skyvern",
     "url": "https://github.com/Skyvern-AI/skyvern",

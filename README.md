@@ -116,6 +116,7 @@ Agents that operate computers the way humans do — clicking, typing, and seeing
 - [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/) — OpenAI's agentic product for browser automation and long multi-step tasks; absorbed Operator in July 2025.
 - [OpenAI Operator](https://openai.com/index/introducing-operator/) `(deprecated)` — Standalone browser-automation product (Jan 2025); merged into ChatGPT Agent on July 17, 2025.
 - [Browser Use](https://github.com/browser-use/browser-use) `OSS` — Widely-used open-source browser-agent library (Playwright); CLI 2.0 uses the Chrome DevTools Protocol.
+- [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) `OSS` `(beta)` — Open-source Windows desktop agent harness with tool execution and persistent Goals; currently in staging.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) `OSS` — Enterprise browser-RPA replacement; planner-agent-validator architecture.
 - [Agent S3 (Simular)](https://www.simular.ai/articles/agent-s3) `OSS` — Full-desktop (macOS/Linux/Windows) and Android GUI agent.
 - [OmniParser v2](https://www.microsoft.com/en-us/research/articles/omniparser-v2-turning-any-llm-into-a-computer-use-agent/) `OSS` — Microsoft's vision GUI-grounding module that turns any LLM into a GUI agent; pairs with OmniTool.
