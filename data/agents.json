@@ -943,6 +943,18 @@
     "description": "ZenML's durable execution framework: checkpoints, replay, and stateful flows for long-running agent systems."
   },
   {
+    "id": "gagent",
+    "name": "gAgent",
+    "url": "https://codeberg.org/hdd-robot/gAgent",
+    "github": null,
+    "license": "GPL-3.0",
+    "status": "active",
+    "categories": [
+      "orchestration"
+    ],
+    "description": "C++17 multi-agent framework combining FIPA-based communication, symbolic planning and optional LLM integration for hybrid neuro-symbolic agents."
+  },
+  {
     "id": "mcp",
     "name": "MCP (Model Context Protocol)",
     "url": "https://modelcontextprotocol.io",
