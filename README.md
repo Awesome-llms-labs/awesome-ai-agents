@@ -207,6 +207,7 @@ Isolated execution for agent code, plus the tool-calling platforms that let agen
 - [E2B](https://e2b.dev) `OSS` — Cloud sandboxes for agent-generated code; desktop (computer-use) sandboxes.
 - [Arcade](https://www.arcade.dev) `OSS` — Tool-calling platform with per-user authorization; agents act as the user, not a bot.
 - [Composio](https://composio.dev) `OSS` — Managed auth and app integrations as agent tools; skips OAuth plumbing for Gmail, Slack, Jira.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) `OSS` — MIT-licensed Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless + `/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 for spend-only virtual Visa/Mastercard cards, 150+ country eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) `OSS` — AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms.
 
 ---
