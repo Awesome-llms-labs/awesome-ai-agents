@@ -1377,5 +1377,17 @@
       "sandboxes"
     ],
     "description": "AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms."
+  },
+  {
+    "id": "propr",
+    "name": "ProPR",
+    "url": "https://github.com/integry/propr",
+    "github": "integry/propr",
+    "license": "Apache-2.0",
+    "status": "active",
+    "categories": [
+      "orchestration"
+    ],
+    "description": "Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, with a Docker container and Git worktree per parallel coding task."
   }
 ]
