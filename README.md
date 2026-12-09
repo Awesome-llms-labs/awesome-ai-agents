@@ -134,6 +134,7 @@ Frameworks whose primary abstraction is multi-agent coordination. (Single-agent 
 - [AgentScope](https://github.com/agentscope-ai/agentscope) `OSS` — Alibaba's production-ready multi-agent framework with visual drag-and-drop tooling.
 - [Agency Swarm](https://github.com/VRSEN/agency-swarm) `OSS` — Swarms of agents with distinct roles; type-safe tools with auto-validation.
 - [Kitaru](https://github.com/zenml-io/kitaru) `OSS` — ZenML's durable execution framework: checkpoints, replay, and stateful flows for long-running agent systems.
+- [ProPR](https://github.com/integry/propr) `OSS` — Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, with a Docker container and Git worktree per parallel coding task.
 
 ---
 
