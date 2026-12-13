@@ -8,6 +8,10 @@ The agent ecosystem moves fast — products get acquired, deprecated, or wound d
 - **OpenAI Swarm** (archived) — lightweight educational multi-agent handoff pattern; archived reference implementation, superseded by the [OpenAI Agents SDK](../README.md#agent-frameworks--sdks).
 - **AutoGen** (legacy) — Microsoft's conversational multi-agent framework; superseded by the converged [Microsoft Agent Framework](../README.md#agent-frameworks--sdks) and continued by the community as [AG2](../README.md#agent-frameworks--sdks).
 
+## Beta / preview
+
+- **TulipFarm** (beta) — open-source, self-hostable agent workspace for business records, knowledge, and workflows; currently a research preview.
+
 ## Sunsetting / maintenance mode
 
 - **Flowise** (sunsetting) — visual LangChain/LlamaIndex agent builder; repository archived. Do not build on it.

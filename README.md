@@ -79,6 +79,7 @@ Hosted platforms for building, running, and managing agents — low-code to full
 - [Agno AgentOS](https://www.agno.com/) — Hosted and self-hosted agent operating system behind the Agno framework.
 - [LiveKit Agents](https://github.com/livekit/agents) `OSS` — Real-time voice agent framework on WebRTC; open source with plugin architecture and MCP support.
 - [Zapier Agents](https://zapier.com/agents) — Custom AI teammates inside Zapier automations, grounded in company knowledge.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) `OSS` `(beta)` — Open-source, self-hostable workspace where agents run business records, knowledge, and workflows with human approval steps.
 - [Flowise](https://github.com/FlowiseAI/Flowise) `OSS` `(sunsetting)` — Visual LangChain/LlamaIndex agent builder; sunsetting — do not build on it.
 
 ## Autonomous Coding Agents

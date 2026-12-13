@@ -474,6 +474,18 @@
     "description": "Custom AI teammates inside Zapier automations, grounded in company knowledge."
   },
   {
+    "id": "tulipfarm",
+    "name": "TulipFarm",
+    "url": "https://github.com/TulipFarm/tulipfarm",
+    "github": "TulipFarm/tulipfarm",
+    "license": "AGPL-3.0-only",
+    "status": "beta",
+    "categories": [
+      "platforms"
+    ],
+    "description": "Open-source, self-hostable workspace where agents run business records, knowledge, and workflows with human approval steps."
+  },
+  {
     "id": "flowise",
     "name": "Flowise",
     "url": "https://github.com/FlowiseAI/Flowise",
