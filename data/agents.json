@@ -138,8 +138,8 @@
   {
     "id": "strands-agents",
     "name": "Amazon Strands Agents",
-    "url": "https://github.com/strands-agents/sdk-python",
-    "github": "strands-agents/sdk-python",
+    "url": "https://github.com/strands-agents/harness-sdk",
+    "github": "strands-agents/harness-sdk",
     "license": "Apache-2.0",
     "status": "active",
     "categories": [
@@ -222,8 +222,8 @@
   {
     "id": "metagpt",
     "name": "MetaGPT",
-    "url": "https://github.com/geekan/MetaGPT",
-    "github": "geekan/MetaGPT",
+    "url": "https://github.com/FoundationAgents/MetaGPT",
+    "github": "FoundationAgents/MetaGPT",
     "license": "MIT",
     "status": "active",
     "categories": [
@@ -269,16 +269,16 @@
     "description": "The 2023 autonomous-agent pioneer; general-purpose agents that plan and execute tasks."
   },
   {
-    "id": "vertex-ai-agent-builder",
-    "name": "Vertex AI Agent Builder",
-    "url": "https://docs.cloud.google.com/agent-builder/overview",
+    "id": "gemini-enterprise-agent-platform",
+    "name": "Gemini Enterprise Agent Platform",
+    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview",
     "github": null,
     "license": "commercial",
     "status": "active",
     "categories": [
       "platforms"
     ],
-    "description": "Google Cloud's managed agent development platform; framework-agnostic runtime with RAG Engine and Google Search grounding."
+    "description": "Google Cloud's managed agent development platform, formerly Vertex AI Agent Builder; framework-agnostic runtime with RAG Engine and Google Search grounding."
   },
   {
     "id": "chatgpt-agent",
@@ -294,6 +294,18 @@
     "description": "OpenAI's agentic product for browser automation and long multi-step tasks; absorbed Operator in July 2025."
   },
   {
+    "id": "gemini-agent",
+    "name": "Gemini agent",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+    "github": null,
+    "license": "proprietary",
+    "status": "active",
+    "categories": [
+      "platforms"
+    ],
+    "description": "Google's proactive agent in the Gemini app's Agent tab; runs errands across Gmail, Calendar, and the web in one continuous conversation, with background web work in isolated VMs."
+  },
+  {
     "id": "claude-managed-agents",
     "name": "Claude Managed Agents",
     "url": "https://platform.claude.com/docs/en/managed-agents/overview",
@@ -304,6 +316,30 @@
       "platforms"
     ],
     "description": "Anthropic's hosted agent execution environment; stateful sessions with sandboxing, no own infra needed."
+  },
+  {
+    "id": "sierra",
+    "name": "Sierra",
+    "url": "https://sierra.ai/blog/browser-tasks",
+    "github": null,
+    "license": "commercial",
+    "status": "active",
+    "categories": [
+      "platforms"
+    ],
+    "description": "Customer-experience agent platform; Browser Tasks let agents log in to and work in systems without APIs, scripted or agentic, with scoped access and audit trails."
+  },
+  {
+    "id": "langsmith-managed-agents",
+    "name": "LangSmith Managed Agents",
+    "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+    "github": null,
+    "license": "commercial",
+    "status": "active",
+    "categories": [
+      "platforms"
+    ],
+    "description": "LangChain's hosted runtime for persistent agents: Deep Agents harness with memory, schedules, Slack/email channels, and sandboxes; LangSmith Cloud, BYOC, or self-hosted."
   },
   {
     "id": "amazon-bedrock-agents",
@@ -510,6 +546,18 @@
     "description": "Anthropic's terminal-first agentic coding tool: subagents, hooks, plan mode, MCP."
   },
   {
+    "id": "sakana-code",
+    "name": "Sakana Code",
+    "url": "https://sakana.ai/code/",
+    "github": "SakanaAI/SakanaCode",
+    "license": "Apache-2.0",
+    "status": "beta",
+    "categories": [
+      "coding"
+    ],
+    "description": "Sakana AI's local-first coding agent (desktop app and CLI on a Rust core) tuned for Fugu Max; sandboxed workspace-write by default."
+  },
+  {
     "id": "codex-cli",
     "name": "Codex CLI",
     "url": "https://github.com/openai/codex",
@@ -546,16 +594,16 @@
     "description": "Agent mode and completion across VS Code and JetBrains; BYOK for enterprise."
   },
   {
-    "id": "windsurf",
-    "name": "Windsurf",
-    "url": "https://windsurf.com/",
+    "id": "devin-desktop",
+    "name": "Devin Desktop",
+    "url": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
     "github": null,
     "license": "proprietary",
     "status": "active",
     "categories": [
       "coding"
     ],
-    "description": "Agentic IDE with \"Cascade\" flow and worktrees."
+    "description": "Windsurf's successor (renamed June 2026): full IDE with an Agent Command Center for local and cloud agents, ACP support, and Devin Local replacing Cascade."
   },
   {
     "id": "aider",
@@ -615,7 +663,7 @@
     "categories": [
       "coding"
     ],
-    "description": "Cognition's autonomous cloud software engineer; CLI and API."
+    "description": "Cognition's autonomous cloud software engineer; CLI and API. Devin Bots can own Outcomes with Budgets: a measurable target plus a compute allowance."
   },
   {
     "id": "google-jules",
@@ -632,8 +680,8 @@
   {
     "id": "openhands",
     "name": "OpenHands",
-    "url": "https://github.com/All-Hands-AI/OpenHands",
-    "github": "All-Hands-AI/OpenHands",
+    "url": "https://github.com/OpenHands/OpenHands",
+    "github": "OpenHands/OpenHands",
     "license": "MIT",
     "status": "active",
     "categories": [
@@ -656,8 +704,8 @@
   {
     "id": "opencode",
     "name": "opencode",
-    "url": "https://github.com/sst/opencode",
-    "github": "sst/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "github": "anomalyco/opencode",
     "license": "MIT",
     "status": "active",
     "categories": [
@@ -668,14 +716,14 @@
   {
     "id": "goose",
     "name": "Goose",
-    "url": "https://github.com/block/goose",
-    "github": "block/goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "github": "aaif-goose/goose",
     "license": "Apache-2.0",
     "status": "active",
     "categories": [
       "coding"
     ],
-    "description": "Block's extensible local agent; recipes, MCP-native, Agent Client Protocol support."
+    "description": "Extensible local agent, started at Block; recipes, MCP-native, Agent Client Protocol support."
   },
   {
     "id": "roo-code",
@@ -786,6 +834,18 @@
     "description": "Computer-Using Agent model via the Responses API `computer` tool; originally powered Operator."
   },
   {
+    "id": "chatgpt-skydive",
+    "name": "ChatGPT Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "github": null,
+    "license": "proprietary",
+    "status": "beta",
+    "categories": [
+      "computer-use"
+    ],
+    "description": "Real-time computer use in the ChatGPT macOS app; streams live screen video and voice to the model, over 10× faster than earlier ChatGPT computer use."
+  },
+  {
     "id": "openai-operator",
     "name": "OpenAI Operator",
     "url": "https://openai.com/index/introducing-operator/",
@@ -848,8 +908,8 @@
   {
     "id": "aihawk",
     "name": "AIHawk",
-    "url": "https://github.com/feder-cr/AIHawk",
-    "github": "feder-cr/AIHawk",
+    "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+    "github": "feder-cr/Jobs_Applier_AI_Agent",
     "license": "MIT",
     "status": "active",
     "categories": [
@@ -1345,8 +1405,8 @@
   {
     "id": "nemo-guardrails",
     "name": "NVIDIA NeMo Guardrails",
-    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
-    "github": "NVIDIA/NeMo-Guardrails",
+    "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "github": "NVIDIA-NeMo/Guardrails",
     "license": null,
     "status": "active",
     "categories": [

@@ -1,6 +1,6 @@
 # Status Changes
 
-The agent ecosystem moves fast — products get acquired, deprecated, or wound down. This log tracks entries in the [main list](../README.md) whose status isn't plain "active". Last updated **2026-09-29**.
+The agent ecosystem moves fast — products get acquired, deprecated, or wound down. This log tracks entries in the [main list](../README.md) whose status isn't plain "active". Last updated **2026-12-16**.
 
 ## Deprecated / archived
 
@@ -21,6 +21,11 @@ The agent ecosystem moves fast — products get acquired, deprecated, or wound d
 - **Lakera Guard** → Check Point (Sept 2025). Buy via Check Point.
 - **Robust Intelligence** → Cisco. AI firewall + red teaming.
 - **Protect AI** → Palo Alto Networks (reported). Model scanning + ML supply-chain security.
+
+## Renames
+
+- **Windsurf → Devin Desktop** (June 2026). Cognition relaunched Windsurf as [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop): the same IDE with an Agent Command Center; Devin Local succeeds the Cascade agent. Existing Windsurf installs update over the air.
+- **Vertex AI Agent Builder → Gemini Enterprise Agent Platform** (April 2026). Agent Builder became part of [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview), the evolution of Vertex AI. Google's docs now also use the shorter name "Gemini platform".
 
 ## Governance moves
 
