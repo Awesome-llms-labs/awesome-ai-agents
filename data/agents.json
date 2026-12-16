@@ -441,13 +441,13 @@
     "id": "agno-agentos",
     "name": "Agno AgentOS",
     "url": "https://docs.agno.com/agent-os/introduction",
-    "github": null,
-    "license": "commercial",
+    "github": "agno-agi/agno",
+    "license": "Apache-2.0",
     "status": "active",
     "categories": [
       "platforms"
     ],
-    "description": "Hosted and self-hosted agent operating system behind the Agno framework."
+    "description": "Open-source FastAPI runtime that serves Agno agents, teams, and workflows as APIs in your own infrastructure; optional hosted Control Plane."
   },
   {
     "id": "livekit-agents",
