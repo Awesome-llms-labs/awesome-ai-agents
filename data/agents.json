@@ -1244,6 +1244,18 @@
     "description": "OTel-native tracing with RAG/agent evaluation; commercial Arize AX on top."
   },
   {
+    "id": "traceroot",
+    "name": "traceroot",
+    "url": "https://traceroot.ai/",
+    "github": "traceroot-ai/traceroot",
+    "license": "Apache-2.0",
+    "status": "active",
+    "categories": [
+      "observability"
+    ],
+    "description": "Agent tracing with LLM-judge detectors on production traces and offline evals; Apache-2.0 core, ee/ directories under a separate license."
+  },
+  {
     "id": "helicone",
     "name": "Helicone",
     "url": "https://www.helicone.ai/",
