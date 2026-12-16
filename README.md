@@ -2,7 +2,7 @@
 
 > The comprehensive, up-to-date directory of the **AI agent ecosystem** — frameworks and SDKs for building agents, hosted agent platforms, autonomous coding agents, computer-use/GUI agents, multi-agent orchestration, and the infrastructure underneath it all: protocols, evals, memory, observability, marketplaces, security, and sandboxes.
 
-This list tracks every notable product in the space as of **September 2026**. A machine-readable copy lives in [`data/agents.json`](data/agents.json).
+This list tracks every notable product in the space as of **December 2026**. A machine-readable copy lives in [`data/agents.json`](data/agents.json).
 
 > **Scope:** This is the *broad ecosystem* list — the starting point for anything agent-related. It covers single-agent frameworks and SDKs, hosted agent development platforms, autonomous coding agents, and computer-use/GUI agents, alongside the supporting layers (protocols, evals, memory, observability, marketplaces, security, sandboxes). Its Multi-Agent Orchestration section overlaps with two sibling lists: when you want *depth on coordination itself* rather than ecosystem breadth, open [awesome-AI-agent-orchestration](https://github.com/awesome-llms-labs/awesome-AI-agent-orchestration) (the coordination mechanisms: graphs, handoffs, protocols, memory, durable execution) or [awesome-multi-agents-workflow](https://github.com/awesome-llms-labs/awesome-multi-agents-workflow) (multi-agent teams as working systems: crews, supervisor teams, SaaS/cloud platforms, workflow infrastructure).
 
@@ -76,7 +76,7 @@ Hosted platforms for building, running, and managing agents — low-code to full
 - [Dify](https://github.com/langgenius/dify) `OSS` — Open-source LLMOps platform with visual agent builder and broad plugin marketplace.
 - [n8n](https://n8n.io/) `OSS` — Workflow automation with native AI-agent nodes and MCP support; self-hostable.
 - [Activepieces](https://github.com/activepieces/activepieces) `OSS` — Open-source AI workflow automation; MCP-server-first automation for agents.
-- [Agno AgentOS](https://www.agno.com/) — Hosted and self-hosted agent operating system behind the Agno framework.
+- [Agno AgentOS](https://docs.agno.com/agent-os/introduction) — Hosted and self-hosted agent operating system behind the Agno framework.
 - [LiveKit Agents](https://github.com/livekit/agents) `OSS` — Real-time voice agent framework on WebRTC; open source with plugin architecture and MCP support.
 - [LazyMind](https://github.com/LazyAGI/LazyMind) `OSS` — AI Skill Runtime that turns reusable Skills into observable, recoverable workflows with review checkpoints and versioned artifacts.
 - [Zapier Agents](https://zapier.com/agents) — Custom AI teammates inside Zapier automations, grounded in company knowledge.
@@ -172,7 +172,7 @@ How agents remember — short-term context, long-term knowledge, and self-editin
 - [mem0](https://mem0.ai/) `OSS` — Self-improving memory layer for agents and assistants.
 - [Zep](https://www.getzep.com/) — Managed memory on a temporal knowledge graph; community edition deprecated — enterprise continues on the Graphiti engine.
 - [Graphiti](https://github.com/getzep/graphiti) `OSS` — Real-time bi-temporal knowledge-graph engine (powers Zep); hybrid semantic + keyword + graph retrieval.
-- [Letta](https://github.com/letta-ai/letta-code) `OSS` — Stateful agent platform (ex-MemGPT): self-editing memory blocks; Git-backed context.
+- [Letta](https://github.com/letta-ai/letta) `OSS` — Stateful agent platform (ex-MemGPT): self-editing memory blocks; Git-backed context.
 - [Cognee](https://www.cognee.ai/) `OSS` — Open-source memory engine; self-hosted knowledge graph via an ECL pipeline.
 
 ## Agent Observability
@@ -233,9 +233,9 @@ Notable recent churn — see [docs/status-changes.md](docs/status-changes.md) fo
 
 ## Related Lists
 
-- [awesome-ai-sandboxes](https://github.com/dakotac1994/awesome-ai-sandboxes) — the deep dive on AI sandboxes and coding-agent sandboxes (this list's [Agent Sandboxes](#agent-sandboxes--tool-platforms) section is the short version).
-- [awesome-microVM](https://github.com/dakotac1994/awesome-microVM) — the microVM ecosystem underneath most agent sandboxes.
-- [awesome-jev](https://github.com/dakotac1994/awesome-jev) — TypeSafe Jev / System One: fast, typed AI decisions with calibrated confidence.
+- [awesome-ai-sandboxes](https://github.com/Awesome-llms-labs/awesome-ai-sandboxes) — the deep dive on AI sandboxes and coding-agent sandboxes (this list's [Agent Sandboxes](#agent-sandboxes--tool-platforms) section is the short version).
+- [awesome-microVM](https://github.com/Awesome-llms-labs/awesome-microVM) — the microVM ecosystem underneath most agent sandboxes.
+- [awesome-jev](https://github.com/Awesome-llms-labs/awesome-jev) — TypeSafe Jev / System One: fast, typed AI decisions with calibrated confidence.
 
 ## Contributing
 

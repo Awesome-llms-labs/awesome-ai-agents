@@ -56,3 +56,5 @@ jobs:
                 f"{sum(len(e['categories']) for e in data)} category placements")
           print(Counter(c for e in data for c in e["categories"]))
           EOF
+      - name: Check README and agents.json are in sync
+        run: python3 scripts/check_readme_sync.py

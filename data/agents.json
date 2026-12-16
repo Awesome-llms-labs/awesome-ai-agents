@@ -440,7 +440,7 @@
   {
     "id": "agno-agentos",
     "name": "Agno AgentOS",
-    "url": "https://www.agno.com/",
+    "url": "https://docs.agno.com/agent-os/introduction",
     "github": null,
     "license": "commercial",
     "status": "active",
@@ -1185,8 +1185,8 @@
   {
     "id": "letta",
     "name": "Letta",
-    "url": "https://github.com/letta-ai/letta-code",
-    "github": "letta-ai/letta-code",
+    "url": "https://github.com/letta-ai/letta",
+    "github": "letta-ai/letta",
     "license": "Apache-2.0",
     "status": "active",
     "categories": [
