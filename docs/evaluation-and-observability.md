@@ -23,7 +23,7 @@ Vendor-reported benchmark numbers (e.g. "first to cross OSWorld") should be trea
 - [Arize Phoenix](../README.md#agent-observability): OTel-native tracing with RAG/agent evaluation; strong notebook ergonomics.
 - [Helicone](../README.md#agent-observability) is in maintenance mode since March 2026 — fine if you're already on it, avoid for greenfield.
 
-Framework-native options also exist: the [OpenAI Agents SDK](../README.md#agent-frameworks--sdks) ships built-in tracing, and most managed platforms ([Vertex AI Agent Builder](../README.md#agent-development-platforms), [Azure AI Foundry](../README.md#agent-development-platforms)) bundle observability.
+Framework-native options also exist: the [OpenAI Agents SDK](../README.md#agent-frameworks--sdks) ships built-in tracing, and most managed platforms ([Gemini Enterprise Agent Platform](../README.md#agent-development-platforms), [Azure AI Foundry](../README.md#agent-development-platforms)) bundle observability.
 
 ## The production checklist
 

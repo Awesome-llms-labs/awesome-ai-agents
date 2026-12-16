@@ -46,14 +46,14 @@ Libraries and SDKs for building agents — single-agent loops, tool use, and mul
 - [CrewAI](https://docs.crewai.com) `OSS` — Role-based multi-agent framework; agents, tasks, and crews map to real teams.
 - [OpenAI Agents SDK](https://openai.github.io/openai-agents-python) `OSS` — Lightweight, handoff-centric agent framework from OpenAI with tracing and guardrails.
 - [Google ADK](https://google.github.io/adk-docs/) `OSS` — Google's multi-agent framework with A2A built in; hierarchical agent systems pair with Vertex AI.
-- [Amazon Strands Agents](https://github.com/strands-agents/sdk-python) `OSS` — AWS-native composable agent framework.
+- [Amazon Strands Agents](https://github.com/strands-agents/harness-sdk) `OSS` — AWS-native composable agent framework.
 - [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk) — Anthropic's SDK for building Claude-powered agents; MCP-native with extended thinking (Python and TypeScript SDKs).
 - [smolagents](https://github.com/huggingface/smolagents) `OSS` — Hugging Face's minimal, code-first agent library.
 - [Pydantic-AI](https://github.com/pydantic/pydantic-ai) `OSS` — Type-safe agent framework from the Pydantic team with validated structured outputs.
 - [Agno](https://www.agno.com/) `OSS` — High-performance agent framework with multimodal support; Teams primitive and AgentOS runtime.
 - [Mastra](https://github.com/mastra-ai/mastra) `OSS` — TypeScript-first agent framework with built-in memory, evals, RAG, and MCP.
 - [Vercel AI SDK](https://github.com/vercel/ai) `OSS` — Streaming-first agent SDK for web apps and agent UIs.
-- [MetaGPT](https://github.com/geekan/MetaGPT) `OSS` — Multi-agent software-company simulation with SOPs and typed artifact pub/sub between roles.
+- [MetaGPT](https://github.com/FoundationAgents/MetaGPT) `OSS` — Multi-agent software-company simulation with SOPs and typed artifact pub/sub between roles.
 - [CAMEL-AI](https://www.camel-ai.org) `OSS` — Communicative-agent framework for role-play and multi-agent research.
 - [DSPy](https://dspy.ai/) `OSS` — Declarative programming of LM pipelines with automatic prompt optimization (Stanford NLP).
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) `OSS` — The 2023 autonomous-agent pioneer; general-purpose agents that plan and execute tasks.
@@ -62,9 +62,12 @@ Libraries and SDKs for building agents — single-agent loops, tool use, and mul
 
 Hosted platforms for building, running, and managing agents — low-code to fully managed runtimes.
 
-- [Vertex AI Agent Builder](https://docs.cloud.google.com/agent-builder/overview) — Google Cloud's managed agent development platform; framework-agnostic runtime with RAG Engine and Google Search grounding.
+- [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview) — Google Cloud's managed agent development platform, formerly Vertex AI Agent Builder; framework-agnostic runtime with RAG Engine and Google Search grounding.
 - [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/) — OpenAI's agentic product for browser automation and long multi-step tasks; absorbed Operator in July 2025.
+- [Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent) — Google's proactive agent in the Gemini app's Agent tab; runs errands across Gmail, Calendar, and the web in one continuous conversation, with background web work in isolated VMs.
 - [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) `(beta)` — Anthropic's hosted agent execution environment; stateful sessions with sandboxing, no own infra needed.
+- [Sierra](https://sierra.ai/blog/browser-tasks) — Customer-experience agent platform; Browser Tasks let agents log in to and work in systems without APIs, scripted or agentic, with scoped access and audit trails.
+- [LangSmith Managed Agents](https://www.langchain.com/blog/langsmith-managed-agents) — LangChain's hosted runtime for persistent agents: Deep Agents harness with memory, schedules, Slack/email channels, and sandboxes; LangSmith Cloud, BYOC, or self-hosted.
 - [Amazon Bedrock Agents / AgentCore](https://aws.amazon.com/bedrock/agents/) — AWS managed agent service; framework-agnostic, multi-model, with Bedrock Guardrails.
 - [Azure AI Foundry](https://ai.azure.com/) — Full-stack AI platform with managed agent runtime for Microsoft-centric shops.
 - [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) — Low-code agent builder for Microsoft 365, Dynamics, and Power Platform.
@@ -87,20 +90,21 @@ Hosted platforms for building, running, and managing agents — low-code to full
 Agents that write, edit, test, and ship code — terminal CLIs, IDE extensions, and cloud engineers.
 
 - [Claude Code](https://github.com/anthropics/claude-code) — Anthropic's terminal-first agentic coding tool: subagents, hooks, plan mode, MCP.
+- [Sakana Code](https://sakana.ai/code/) `OSS` `(beta)` — Sakana AI's local-first coding agent (desktop app and CLI on a Rust core) tuned for Fugu Max; sandboxed workspace-write by default.
 - [Codex CLI](https://github.com/openai/codex) `OSS` — OpenAI's open-source terminal coding agent; headless `codex exec` and MCP server mode.
 - [Cursor](https://cursor.com/) — AI-native IDE with background agents; the IDE agent to beat.
 - [GitHub Copilot](https://github.com/features/copilot) — Agent mode and completion across VS Code and JetBrains; BYOK for enterprise.
-- [Windsurf](https://windsurf.com/) — Agentic IDE with "Cascade" flow and worktrees.
+- [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) — Windsurf's successor (renamed June 2026): full IDE with an Agent Command Center for local and cloud agents, ACP support, and Devin Local replacing Cascade.
 - [Aider](https://github.com/Aider-AI/aider) `OSS` — Open-source CLI pair-programmer with strong git integration; BYO LLM.
 - [Cline](https://github.com/cline/cline) `OSS` — Open-source autonomous coding agent for VS Code; transparent consumption, headless SDK.
 - [Continue](https://github.com/continuedev/continue) `OSS` — Open-source, model-agnostic IDE extension agent; Mission Control UI and cloud agents.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) `OSS` — Google's open-source terminal agent with LSP integration.
-- [Devin](https://devin.ai/) — Cognition's autonomous cloud software engineer; CLI and API.
+- [Devin](https://devin.ai/) — Cognition's autonomous cloud software engineer; CLI and API. Devin Bots can own Outcomes with Budgets: a measurable target plus a compute allowance.
 - [Google Jules](https://jules.google) — Asynchronous autonomous coding agent; GitHub-integrated, runs in cloud sandboxes.
-- [OpenHands](https://github.com/All-Hands-AI/OpenHands) `OSS` — Open-source "developer control center"; SDK, CLI, GUI, and Agent Canvas.
+- [OpenHands](https://github.com/OpenHands/OpenHands) `OSS` — Open-source "developer control center"; SDK, CLI, GUI, and Agent Canvas.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) `OSS` — Research-grade automated GitHub-issue solver (Princeton); the academic reference coding agent.
-- [opencode](https://github.com/sst/opencode) `OSS` — Open-source terminal AI coding agent (TUI) with plugin support and headless JSON mode.
-- [Goose](https://github.com/block/goose) `OSS` — Block's extensible local agent; recipes, MCP-native, Agent Client Protocol support.
+- [opencode](https://github.com/anomalyco/opencode) `OSS` — Open-source terminal AI coding agent (TUI) with plugin support and headless JSON mode.
+- [Goose](https://github.com/aaif-goose/goose) `OSS` — Extensible local agent, started at Block; recipes, MCP-native, Agent Client Protocol support.
 - [Roo Code](https://github.com/RooCodeInc/Roo-Code) `OSS` — Autonomous agent extension in the Cline lineage; multi-mode with cloud agents.
 - [Kilo Code](https://github.com/Kilo-Org/kilocode) `OSS` — Agentic coding extension for VS Code and JetBrains; multi-mode context and Memory Bank.
 - [Crush](https://github.com/charmbracelet/crush) `OSS` — Charmbracelet's TUI coding agent (Go) with multi-model configs.
@@ -116,12 +120,13 @@ Agents that operate computers the way humans do — clicking, typing, and seeing
 - [Claude in Chrome](https://code.claude.com/docs/en/chrome) — Browser extension that drives the user's installed Chrome.
 - [OpenAI CUA](https://openai.com/index/computer-using-agent/) — Computer-Using Agent model via the Responses API `computer` tool; originally powered Operator.
 - [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/) — OpenAI's agentic product for browser automation and long multi-step tasks; absorbed Operator in July 2025.
+- [ChatGPT Skydive](https://openai.com/index/meet-skydive/) `(beta)` — Real-time computer use in the ChatGPT macOS app; streams live screen video and voice to the model, over 10× faster than earlier ChatGPT computer use.
 - [OpenAI Operator](https://openai.com/index/introducing-operator/) `(deprecated)` — Standalone browser-automation product (Jan 2025); merged into ChatGPT Agent on July 17, 2025.
 - [Browser Use](https://github.com/browser-use/browser-use) `OSS` — Widely-used open-source browser-agent library (Playwright); CLI 2.0 uses the Chrome DevTools Protocol.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) `OSS` — Enterprise browser-RPA replacement; planner-agent-validator architecture.
 - [Agent S3 (Simular)](https://www.simular.ai/articles/agent-s3) `OSS` — Full-desktop (macOS/Linux/Windows) and Android GUI agent.
 - [OmniParser v2](https://www.microsoft.com/en-us/research/articles/omniparser-v2-turning-any-llm-into-a-computer-use-agent/) `OSS` — Microsoft's vision GUI-grounding module that turns any LLM into a GUI agent; pairs with OmniTool.
-- [AIHawk](https://github.com/feder-cr/AIHawk) `OSS` — Job-application automation agent; Firefox-based community project.
+- [AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent) `OSS` — Job-application automation agent; Firefox-based community project.
 - [OSWorld](https://github.com/xlang-ai/OSWorld) `OSS` — Real-computer OS task benchmark/environment across Ubuntu, Windows, and macOS; the standard computer-use benchmark.
 - [AndroidWorld](https://github.com/google-research/android_world) `OSS` — Real Android phone-control benchmark from Google Research.
 
@@ -200,7 +205,7 @@ Keeping agents safe: prompt-injection defense, AI firewalls, model scanning, and
 - [Lakera Guard](https://www.lakera.ai/lakera-guard) — Real-time prompt-injection and data-leak protection. 🔀 **Acquired by Check Point (Sept 2025).**
 - [Robust Intelligence](https://robustintelligence.com) — AI firewall and automated red teaming. 🔀 **Acquired by Cisco.**
 - [Protect AI](https://protectai.com) — Model scanning and ML supply-chain security. 🔀 **Acquired by Palo Alto Networks.**
-- [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) `OSS` — Programmable, open-source guardrails toolkit (Colang).
+- [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) `OSS` — Programmable, open-source guardrails toolkit (Colang).
 
 ## Agent Sandboxes & Tool Platforms
 
@@ -220,6 +225,7 @@ Isolated execution for agent code, plus the tool-calling platforms that let agen
 - [Evaluation and observability](docs/evaluation-and-observability.md) — benchmarks, tracing, and what to measure before production.
 - [Status changes](docs/status-changes.md) — acquisitions, shutdowns, deprecations, and maintenance-mode entries.
 - [Glossary](docs/glossary.md) — the terms this ecosystem can't stop inventing.
+- [Changelog](CHANGELOG.md) — what changed in each release.
 
 ## Status Changes
 
@@ -230,6 +236,7 @@ Notable recent churn — see [docs/status-changes.md](docs/status-changes.md) fo
 - MCP donated to the Linux Foundation (Dec 2025); IBM's ACP merged into A2A (Aug 2025).
 - Langfuse acquired by ClickHouse (Jan 2026); Helicone in maintenance mode (Mar 2026); Zep Community Edition deprecated.
 - Lakera Guard → Check Point; Robust Intelligence → Cisco; Protect AI → Palo Alto Networks.
+- Windsurf is now Devin Desktop (Jun 2026); Vertex AI Agent Builder is now Gemini Enterprise Agent Platform (Apr 2026).
 
 ## Related Lists
 
