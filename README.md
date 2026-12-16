@@ -76,7 +76,7 @@ Hosted platforms for building, running, and managing agents — low-code to full
 - [Dify](https://github.com/langgenius/dify) `OSS` — Open-source LLMOps platform with visual agent builder and broad plugin marketplace.
 - [n8n](https://n8n.io/) `OSS` — Workflow automation with native AI-agent nodes and MCP support; self-hostable.
 - [Activepieces](https://github.com/activepieces/activepieces) `OSS` — Open-source AI workflow automation; MCP-server-first automation for agents.
-- [Agno AgentOS](https://docs.agno.com/agent-os/introduction) — Hosted and self-hosted agent operating system behind the Agno framework.
+- [Agno AgentOS](https://docs.agno.com/agent-os/introduction) `OSS` — Open-source FastAPI runtime that serves Agno agents, teams, and workflows as APIs in your own infrastructure; optional hosted Control Plane.
 - [LiveKit Agents](https://github.com/livekit/agents) `OSS` — Real-time voice agent framework on WebRTC; open source with plugin architecture and MCP support.
 - [LazyMind](https://github.com/LazyAGI/LazyMind) `OSS` — AI Skill Runtime that turns reusable Skills into observable, recoverable workflows with review checkpoints and versioned artifacts.
 - [Zapier Agents](https://zapier.com/agents) — Custom AI teammates inside Zapier automations, grounded in company knowledge.
