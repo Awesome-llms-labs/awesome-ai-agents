@@ -1381,7 +1381,7 @@
   {
     "id": "orbi",
     "name": "Orbi",
-    "url": "https://orbi.build/?ref=dir-awesome-llms-labs-awesome-agents",
+    "url": "https://orbi.build",
     "github": "orbi-build/orbi",
     "license": "AGPL-3.0",
     "status": "active",
