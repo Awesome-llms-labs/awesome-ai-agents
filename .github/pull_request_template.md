@@ -13,7 +13,7 @@
 - [ ] The link is the project's **official** site, docs, or repository and resolves for humans.
 - [ ] The link has **no tracking, referral, or campaign parameters** (`utm_*`, `ref=`, `source=`, affiliate codes), and the same URL is used in both files.
 - [ ] I've disclosed above whether this is a **self-submission**.
-- [ ] I added the entry to **`README.md`** in the right section as `- [Name](url) - `OSS` Description.` (plain ` - ` separator, tags after the dash, `OSS` only for OSI-licensed projects), and `npx awesome-lint` passes.
+- [ ] I added the entry to **`README.md`** in the right section as ``- [Name](url) - `OSS` Description.`` (plain ` - ` separator, tags after the dash, `OSS` only for OSI-licensed projects), and `npx awesome-lint` passes.
 - [ ] I added the matching object to **`data/agents.json`** (`id`, `name`, `url`, `github`, `license`, `status`, `categories`, `description`).
 - [ ] The description is one plain-language line with **no marketing metrics** (star counts, user counts, "most popular", unverified benchmarks).
 - [ ] If this changes a status (deprecation, acquisition, shutdown), I updated `docs/status-changes.md`.

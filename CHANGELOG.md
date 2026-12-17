@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Devin's description now covers Outcomes and Budgets for Devin Bots.
 - Both renames logged in `docs/status-changes.md` and the README's Status Changes section.
 - The list is now released under CC0 1.0 Universal (previously MIT), as the Awesome index requires; contributions are CC0 too.
-- README formatted to pass `awesome-lint`: entries use `- [Name](url) - tags Description.`, the License section and the Contributing/License Contents links are removed, Guides links are absolute, and ChatGPT Agent and OSWorld are each listed once (with a pointer in the other section).
+- README formatted to pass `awesome-lint`: entries use ``- [Name](url) - tags Description.``, the License section and the Contributing/License Contents links are removed, Guides links are absolute, and ChatGPT Agent and OSWorld are each listed once (with a pointer in the other section).
 
 ### Fixed
 - Moved repositories now point to their current homes: OpenHands (`OpenHands/OpenHands`), NVIDIA NeMo Guardrails (`NVIDIA-NeMo/Guardrails`), Goose (`aaif-goose/goose`), MetaGPT (`FoundationAgents/MetaGPT`), opencode (`anomalyco/opencode`), Amazon Strands Agents (`strands-agents/harness-sdk`), AIHawk (`feder-cr/Jobs_Applier_AI_Agent`).
