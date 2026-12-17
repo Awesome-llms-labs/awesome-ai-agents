@@ -269,6 +269,18 @@
     "description": "The 2023 autonomous-agent pioneer; general-purpose agents that plan and execute tasks."
   },
   {
+    "id": "spring-ai-agent",
+    "name": "Spring AI Agent",
+    "url": "https://github.com/spring-projects-experimental/spring-ai-agent",
+    "github": "spring-projects-experimental/spring-ai-agent",
+    "license": "Apache-2.0",
+    "status": "beta",
+    "categories": [
+      "frameworks"
+    ],
+    "description": "Incubating Java and Kotlin agent framework from the Spring AI team, built with JetBrains; type-safe agent graphs, multi-agent orchestration, durable checkpoints, and A2A support."
+  },
+  {
     "id": "gemini-enterprise-agent-platform",
     "name": "Gemini Enterprise Agent Platform",
     "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview",
@@ -615,7 +627,7 @@
     "categories": [
       "coding"
     ],
-    "description": "Open-source CLI pair-programmer with strong git integration; BYO LLM."
+    "description": "Open-source CLI pair-programmer with strong Git integration; BYO LLM."
   },
   {
     "id": "cline",
@@ -795,7 +807,7 @@
     "categories": [
       "coding"
     ],
-    "description": "Browser grid of live Claude Code / Codex sessions; one real PTY and git worktree per cell, tmux-backed so a disconnect does not kill the run."
+    "description": "Browser grid of live Claude Code / Codex sessions; one real PTY and Git worktree per cell, tmux-backed so a disconnect does not kill the run."
   },
   {
     "id": "anthropic-computer-use",
