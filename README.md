@@ -179,6 +179,7 @@ How agents remember — short-term context, long-term knowledge, and self-editin
 - [Graphiti](https://github.com/getzep/graphiti) `OSS` — Real-time bi-temporal knowledge-graph engine (powers Zep); hybrid semantic + keyword + graph retrieval.
 - [Letta](https://github.com/letta-ai/letta) `OSS` — Stateful agent platform (ex-MemGPT): self-editing memory blocks; Git-backed context.
 - [Cognee](https://www.cognee.ai/) `OSS` — Open-source memory engine; self-hosted knowledge graph via an ECL pipeline.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) `OSS` — Self-hosted memory server that a team's coding agents share over MCP: memory linked to code, a code index and document search; a lesson is flagged when the code it names changes.
 
 ## Agent Observability
 

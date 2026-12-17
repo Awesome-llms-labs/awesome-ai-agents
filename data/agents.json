@@ -1267,6 +1267,18 @@
     "description": "Open-source memory engine; self-hosted knowledge graph via an ECL pipeline."
   },
   {
+    "id": "clickhouse-loom",
+    "name": "ClickHouse Loom",
+    "url": "https://github.com/ClickHouse/loom",
+    "github": "ClickHouse/loom",
+    "license": "Apache-2.0",
+    "status": "active",
+    "categories": [
+      "memory"
+    ],
+    "description": "Self-hosted memory server that a team's coding agents share over MCP: memory linked to code, a code index and document search; a lesson is flagged when the code it names changes."
+  },
+  {
     "id": "langsmith",
     "name": "LangSmith",
     "url": "https://www.langchain.com/langsmith",
