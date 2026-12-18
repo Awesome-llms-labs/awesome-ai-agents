@@ -1473,5 +1473,17 @@
       "sandboxes"
     ],
     "description": "AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms."
+  },
+  {
+    "id": "jiva",
+    "name": "Jiva",
+    "url": "https://github.com/KarmaloopAI/Jiva",
+    "github": "KarmaloopAI/Jiva",
+    "license": "MIT",
+    "status": "active",
+    "categories": [
+      "frameworks"
+    ],
+    "description": "Terminal-first autonomous agent with a Manager-Worker architecture, MCP tool support, and a code-optimized execution engine with LSP integration."
   }
 ]
