@@ -55,6 +55,7 @@ Libraries and SDKs for building agents — single-agent loops, tool use, and mul
 - [DSPy](https://dspy.ai/) - `OSS` Declarative programming of LM pipelines with automatic prompt optimization (Stanford NLP).
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - `OSS` The 2023 autonomous-agent pioneer; general-purpose agents that plan and execute tasks.
 - [Spring AI Agent](https://github.com/spring-projects-experimental/spring-ai-agent) - `OSS` `(beta)` Incubating Java and Kotlin agent framework from the Spring AI team, built with JetBrains; type-safe agent graphs, multi-agent orchestration, durable checkpoints, and A2A support.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) - `OSS` Terminal-first autonomous agent with a Manager-Worker architecture, MCP tool support, and a code-optimized execution engine with LSP integration.
 
 ## Agent Development Platforms
 
