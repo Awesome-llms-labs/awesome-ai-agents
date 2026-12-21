@@ -1328,6 +1328,18 @@
     "description": "Proxy-based LLM observability; in maintenance mode since March 2026 — avoid for greenfield."
   },
   {
+    "id": "agnost-ai",
+    "name": "Agnost AI",
+    "url": "https://agnost.ai/",
+    "github": null,
+    "license": "commercial",
+    "status": "active",
+    "categories": [
+      "observability"
+    ],
+    "description": "Hosted evals for production agents: judges conversations and OpenTelemetry traces against plain-English checks, turns failures into eval datasets, and runs evals as a CI check."
+  },
+  {
     "id": "aws-marketplace-ai-agents",
     "name": "AWS Marketplace — AI Agents & Tools",
     "url": "https://aws.amazon.com/bedrock/agentcore/",

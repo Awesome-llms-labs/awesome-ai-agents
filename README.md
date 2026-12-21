@@ -184,6 +184,7 @@ Tracing, debugging, and evaluating agents in development and production.
 - [Langfuse](https://langfuse.com/) - `OSS` Open-source LLM/agent tracing, evals, and prompt management. 🔀 **Acquired by ClickHouse (Jan 2026).**
 - [Arize Phoenix](https://docs.arize.com/phoenix) - `OSS` OTel-native tracing with RAG/agent evaluation; commercial Arize AX on top.
 - [Helicone](https://www.helicone.ai/) - `(maintenance)` Proxy-based LLM observability; in maintenance mode since March 2026 — avoid for greenfield.
+- [Agnost AI](https://agnost.ai/) - Hosted evals for production agents: judges conversations and OpenTelemetry traces against plain-English checks, turns failures into eval datasets, and runs evals as a CI check.
 
 ## Agent Marketplaces
 
