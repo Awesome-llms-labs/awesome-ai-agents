@@ -1485,5 +1485,17 @@
       "sandboxes"
     ],
     "description": "AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms."
+  },
+  {
+    "id": "health-vietnam",
+    "name": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "github": "healthvietnam/healthvietnam.com",
+    "license": "CC-BY-4.0",
+    "status": "active",
+    "categories": [
+      "sandboxes"
+    ],
+    "description": "Public zero-auth Streamable HTTP MCP server, 5 SKILL.md agent skills, and multilingual clinical reference with 60 deterministic health calculators."
   }
 ]
