@@ -19,7 +19,7 @@ Thanks for helping keep this list current — the agent ecosystem moves fast, an
 1. Add the entry to the right section of `README.md`, keeping alphabetical-ish grouping sensible (sections are roughly ordered by prominence, not strictly alphabetical). Use the format ``- [Name](url) - `OSS` `(status)` Description.``: link, a plain dash, any tags, then a description that starts with a capital letter and ends with a period. List each tool once in the README, in its main section; extra sections go in its `categories` in `data/agents.json`. Run `npx awesome-lint` before opening the PR.
 2. Add the matching object to `data/agents.json` (**both files are required** — a README-only or JSON-only PR fails CI) with fields: `id` (slug), `name`, `url`, `github` (or `null`), `license` (or `null` — never guess), `status`, `categories` (array of section slugs), `description`.
 3. If the entry changes a status (deprecation, acquisition, shutdown), update `docs/status-changes.md` too.
-4. Make sure CI passes: JSON validation, the README ↔ `data/agents.json` sync check (`python3 scripts/check_readme_sync.py`), and the lychee link check run on every PR.
+4. Make sure CI passes: JSON validation, the README ↔ `data/agents.json` sync check (`python3 scripts/check_readme_sync.py`), and the lychee link check on the links your PR adds or changes (existing dead links don't block PRs; a weekly scan tracks them in one "Dead links report" issue).
 5. Fill in the pull request template checklist.
 
 ## Updating or removing entries
