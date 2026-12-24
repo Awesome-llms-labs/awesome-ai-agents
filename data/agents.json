@@ -1485,5 +1485,17 @@
       "sandboxes"
     ],
     "description": "AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms."
+  },
+  {
+    "id": "autotouch-ai",
+    "name": "Autotouch AI",
+    "url": "https://www.autotouch.ai/",
+    "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+    "license": "commercial",
+    "status": "active",
+    "categories": [
+      "sandboxes"
+    ],
+    "description": "AI-first B2B sales engagement platform with Research Tables, 5-provider verified contact enrichment, multichannel email/LinkedIn/parallel dialer sequences with human-in-the-loop approval before outreach goes out, 2-way Attio & HubSpot sync, and hosted Connected Apps MCP."
   }
 ]

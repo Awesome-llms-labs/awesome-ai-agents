@@ -214,6 +214,7 @@ Isolated execution for agent code, plus the tool-calling platforms that let agen
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - `OSS` AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms.
 
 ---
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified contact enrichment, multichannel email/LinkedIn/parallel dialer sequences with human-in-the-loop approval before outreach goes out, 2-way Attio & HubSpot sync, and hosted Connected Apps MCP.
 
 ## Guides
 
