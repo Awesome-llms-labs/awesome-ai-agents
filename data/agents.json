@@ -1463,6 +1463,18 @@
     "description": "Tool-calling platform with per-user authorization; agents act as the user, not a bot."
   },
   {
+    "id": "martllm",
+    "name": "MartLLM",
+    "url": "https://martllm.com",
+    "github": "AL-Global-Org/martllm",
+    "license": "MIT",
+    "status": "active",
+    "categories": [
+      "sandboxes"
+    ],
+    "description": "MCP server and OpenAI-compatible API exposing 1,462 image, video, music and speech models as tools agents can call, with a price shown per call."
+  },
+  {
     "id": "composio",
     "name": "Composio",
     "url": "https://composio.dev",
