@@ -212,6 +212,7 @@ Isolated execution for agent code, plus the tool-calling platforms that let agen
 - [Arcade](https://www.arcade.dev) - `OSS` Tool-calling platform with per-user authorization; agents act as the user, not a bot.
 - [Composio](https://composio.dev) - `OSS` Managed auth and app integrations as agent tools; skips OAuth plumbing for Gmail, Slack, Jira.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - `OSS` AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms.
+- [HighClaws](https://highclaws.com/) - `OSS` `(beta)` Cloud sandboxes for Hermes agents on Proxmox: KVM-isolated VMs, web console, shared browser, automatic backups, multi-tenant billing.
 
 ---
 

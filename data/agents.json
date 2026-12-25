@@ -1485,5 +1485,17 @@
       "sandboxes"
     ],
     "description": "AWS microVMs; the isolation tech underneath most multi-tenant agent execution platforms."
+  },
+  {
+    "id": "highclaws",
+    "name": "HighClaws",
+    "url": "https://highclaws.com/",
+    "github": "highclaws-com/highclaws-core",
+    "license": "AGPL-3.0",
+    "status": "beta",
+    "categories": [
+      "sandboxes"
+    ],
+    "description": "Cloud sandboxes for Hermes agents on Proxmox: KVM-isolated VMs, web console, shared browser, automatic backups, multi-tenant billing."
   }
 ]
