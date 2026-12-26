@@ -72,6 +72,7 @@ Hosted platforms for building, running, and managing agents — low-code to full
 - [Salesforce Agentforce](https://www.salesforce.com/agentforce/) - CRM-native autonomous agents on live Salesforce data; Atlas Reasoning Engine.
 - [Relevance AI](https://relevanceai.com/docs/get-started/introduction) - No-code multi-agent "workforce" builder with a visual canvas; strong in sales/GTM workflows.
 - [Lindy](https://www.lindy.ai/) - Template-first no-code AI employees for email, CRM, and calendar; "Agent Swarms" for parallel tasks.
+- [Octopus Prime](https://octopusprimeai.com) - Hosted AI agent platform where agents work on computers you own, in the apps you already use; risky steps wait for your OK.
 - [Voiceflow](https://www.voiceflow.com) - Omnichannel chat and voice agent design platform; one agent runs across web, app, WhatsApp, SMS, and voice.
 - [Botpress](https://botpress.com/) - Long-standing hosted agent creation and deployment platform.
 - [Dify](https://github.com/langgenius/dify) - `OSS` Open-source LLMOps platform with visual agent builder and broad plugin marketplace.
