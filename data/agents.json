@@ -426,6 +426,18 @@
     "description": "Template-first no-code AI employees for email, CRM, and calendar; \"Agent Swarms\" for parallel tasks."
   },
   {
+    "id": "octopus-prime",
+    "name": "Octopus Prime",
+    "url": "https://octopusprimeai.com",
+    "github": null,
+    "license": "commercial",
+    "status": "active",
+    "categories": [
+      "platforms"
+    ],
+    "description": "Hosted AI agent platform where agents work on computers you own, in the apps you already use; risky steps wait for your OK."
+  },
+  {
     "id": "voiceflow",
     "name": "Voiceflow",
     "url": "https://www.voiceflow.com",
