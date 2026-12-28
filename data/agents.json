@@ -1340,6 +1340,18 @@
     "description": "Hosted evals for production agents: judges conversations and OpenTelemetry traces against plain-English checks, turns failures into eval datasets, and runs evals as a CI check."
   },
   {
+    "id": "traceroot",
+    "name": "traceroot",
+    "url": "https://traceroot.ai/",
+    "github": "traceroot-ai/traceroot",
+    "license": "Apache-2.0",
+    "status": "active",
+    "categories": [
+      "observability"
+    ],
+    "description": "Agent tracing with LLM-judge detectors on production traces and offline evals; Apache-2.0 core, ee/ directories under a separate license."
+  },
+  {
     "id": "aws-marketplace-ai-agents",
     "name": "AWS Marketplace — AI Agents & Tools",
     "url": "https://aws.amazon.com/bedrock/agentcore/",
