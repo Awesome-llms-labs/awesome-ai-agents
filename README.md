@@ -206,6 +206,7 @@ Keeping agents safe: prompt-injection defense, AI firewalls, model scanning, and
 - [Robust Intelligence](https://robustintelligence.com) - AI firewall and automated red teaming. 🔀 **Acquired by Cisco.**
 - [Protect AI](https://protectai.com) - Model scanning and ML supply-chain security. 🔀 **Acquired by Palo Alto Networks.**
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - `OSS` Programmable, open-source guardrails toolkit (Colang).
+- [Foundgine](https://github.com/Foundgine/Foundgine) - `OSS` Semantic execution layer for .NET and Java that authorizes agent and application intent before execution, with optional MCP tools.
 
 ## Agent Sandboxes & Tool Platforms
 
