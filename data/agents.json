@@ -1463,6 +1463,19 @@
     "description": "Programmable, open-source guardrails toolkit (Colang)."
   },
   {
+    "id": "foundgine",
+    "name": "Foundgine",
+    "url": "https://github.com/Foundgine/Foundgine",
+    "github": "Foundgine/Foundgine",
+    "license": "Apache-2.0",
+    "status": "active",
+    "categories": [
+      "security",
+      "sandboxes"
+    ],
+    "description": "Semantic execution layer for .NET and Java that authorizes agent and application intent before execution, with optional MCP tools."
+  },
+  {
     "id": "e2b",
     "name": "E2B",
     "url": "https://e2b.dev",
