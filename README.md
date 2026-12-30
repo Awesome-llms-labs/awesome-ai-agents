@@ -141,6 +141,7 @@ Frameworks whose primary abstraction is multi-agent coordination. (Single-agent 
 - [Kitaru](https://github.com/zenml-io/kitaru) - `OSS` ZenML's durable execution framework: checkpoints, replay, and stateful flows for long-running agent systems.
 
 ---
+- [Alook](https://github.com/alookai/alook) - `OSS` Open-source (Apache-2.0) multiplayer AI team chat workspace connecting local Claude Code, Codex, OpenCode, and Pi agents into shared channels ([guide](https://alook.ai/blog/multiplayer-claude-code)).
 
 ## Communication Protocols
 
